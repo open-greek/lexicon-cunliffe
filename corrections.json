@@ -94204,6 +94204,995 @@
      "text": "ἴἡ ἄλλη σῖτον ἔφερεν"
     }
    }
+  },
+  {
+   "id": "cunliffe-1924-c2219",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "eryo2-cunliffe-lex",
+    "element": "foreign",
+    "nth": 3,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "(σ)ερῦ-"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "(σ)ερῠ-"
+   },
+   "summary": "The print marks the first stem short, (σ)ερῠ-; the encoding has a circumflex, (σ)ερῦ-.",
+   "scan": {
+    "page": 160,
+    "col": "a"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "eryo2-cunliffe-lex",
+     "element": "foreign",
+     "nth": 3,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "(σ)ερῠ-"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "(σ)ερῦ-"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2220",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "eryo2-cunliffe-lex",
+    "element": "foreign",
+    "nth": 4,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "(σ)ρυ-"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "(σ)ρῡ-"
+   },
+   "summary": "The print marks the second stem long, (σ)ρῡ-; the encoding has no mark.",
+   "scan": {
+    "page": 160,
+    "col": "a"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "eryo2-cunliffe-lex",
+     "element": "foreign",
+     "nth": 4,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "(σ)ρῡ-"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "(σ)ρυ-"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2221",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "mastix-cunliffe-lex",
+    "element": "foreign",
+    "nth": 1,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "-ϊγος"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "-ῑγος"
+   },
+   "summary": "The print marks the ι of the genitive ending long, -ῑγος; the encoding has a diaeresis, -ϊγος.",
+   "scan": {
+    "page": 256,
+    "col": "a"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "mastix-cunliffe-lex",
+     "element": "foreign",
+     "nth": 1,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "-ῑγος"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "-ϊγος"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2222",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "trichaix-cunliffe-lex",
+    "element": "foreign",
+    "nth": 1,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "-ϊκος"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "-ϊ̄κος"
+   },
+   "summary": "The print sets a long mark over the diaeresis of the genitive ending, -ϊ̄κος; the encoding has the diaeresis alone.",
+   "scan": {
+    "page": 391,
+    "col": "a"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "trichaix-cunliffe-lex",
+     "element": "foreign",
+     "nth": 1,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "-ϊ̄κος"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "-ϊκος"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2223",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "chalcoglochis-cunliffe-lex",
+    "element": "foreign",
+    "nth": 1,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "-ῖνος"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "-ῑνος"
+   },
+   "summary": "The print marks the ι of the genitive ending long, -ῑνος; the encoding has a circumflex, -ῖνος, which the accent of χαλκογλώχῑνος cannot have.",
+   "scan": {
+    "page": 416,
+    "col": "b"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "chalcoglochis-cunliffe-lex",
+     "element": "foreign",
+     "nth": 1,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "-ῑνος"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "-ῖνος"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2224",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "chalcocnemis-cunliffe-lex",
+    "element": "foreign",
+    "nth": 1,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "-ῖδος"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "-ῑδος"
+   },
+   "summary": "The print marks the ι of the genitive ending long, -ῑδος; the encoding has a circumflex, -ῖδος, which the accent of χαλκοκνήμῑδος cannot have.",
+   "scan": {
+    "page": 416,
+    "col": "b"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "chalcocnemis-cunliffe-lex",
+     "element": "foreign",
+     "nth": 1,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "-ῑδος"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "-ῖδος"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2225",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "apotino-cunliffe-lex",
+    "element": "foreign",
+    "nth": 3,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "-τι- (-τῖ-"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "-τῑ- (-τῖ-"
+   },
+   "summary": "The print marks the first ι long, \"written both -τῑ- (-τῖ-)\"; the encoding has no mark.",
+   "scan": {
+    "page": 50,
+    "col": "a"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "apotino-cunliffe-lex",
+     "element": "foreign",
+     "nth": 3,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "-τῑ- (-τῖ-"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "-τι- (-τῖ-"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2226",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "eniemi-cunliffe-lex",
+    "element": "term",
+    "nth": 2,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {},
+    "text": "Imp. 2 pl."
+   },
+   "correction": {
+    "attributes": {},
+    "text": "Imp. pl."
+   },
+   "summary": "The print has \"Imp. pl.\", as in the 35 other places the encoding has it; the encoding has \"Imp. 2 pl.\" here.",
+   "scan": {
+    "page": 131,
+    "col": "a"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "eniemi-cunliffe-lex",
+     "element": "term",
+     "nth": 2,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {},
+     "text": "Imp. pl."
+    },
+    "correction": {
+     "attributes": {},
+     "text": "Imp. 2 pl."
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2227",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "eniemi-cunliffe-lex",
+    "element": "term",
+    "nth": 3,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "type": "orth",
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "ἐνΐετε"
+   },
+   "correction": {
+    "attributes": {
+     "type": "orth",
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "ἐνῑ́ετε"
+   },
+   "summary": "The print sets a long mark under the acute of the ι, ἐνῑ́ετε; the encoding has a diaeresis, ἐνΐετε.",
+   "scan": {
+    "page": 131,
+    "col": "a"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "eniemi-cunliffe-lex",
+     "element": "term",
+     "nth": 3,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "type": "orth",
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "ἐνῑ́ετε"
+    },
+    "correction": {
+     "attributes": {
+      "type": "orth",
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "ἐνΐετε"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2228",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "iliothi-cunliffe-lex",
+    "element": "foreign",
+    "nth": 3,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "Ἴλιόθι πρό"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "Ἰλιόθι πρό"
+   },
+   "summary": "The print's quotation has the smooth breathing alone on the capital, Ἰλιόθι πρό; the encoding adds an acute, Ἴλιόθι.",
+   "scan": {
+    "page": 199,
+    "col": "b"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "iliothi-cunliffe-lex",
+     "element": "foreign",
+     "nth": 3,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "Ἰλιόθι πρό"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "Ἴλιόθι πρό"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2229",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "nissomai-cunliffe-lex",
+    "element": "foreign",
+    "nth": 1,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "νῖσομαι"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "νῑ́σομαι"
+   },
+   "summary": "The print's second form is νῑ́σομαι, with a long mark under the acute; record c1914 set a circumflex, νῖσομαι, which the accent cannot have on that syllable.",
+   "scan": {
+    "page": 280,
+    "col": "a"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "nissomai-cunliffe-lex",
+     "element": "foreign",
+     "nth": 1,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "νῑ́σομαι"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "νῖσομαι"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2230",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "eimi-cunliffe-lex",
+    "element": "foreign",
+    "nth": 1,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "ἐς-μί"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "ἐσ-μί"
+   },
+   "summary": "The print has ἐσ-μί, with σ before the hyphen; the encoding has final ς.",
+   "scan": {
+    "page": 111,
+    "col": "a"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "eimi-cunliffe-lex",
+     "element": "foreign",
+     "nth": 1,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "ἐσ-μί"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "ἐς-μί"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2231",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "crithai-cunliffe-lex",
+    "element": "foreign",
+    "nth": 2,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "κρς-θαι"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "κρσ-θαι"
+   },
+   "summary": "The print has κρσ-θαι, with σ before the hyphen; the encoding has final ς.",
+   "scan": {
+    "page": 238,
+    "col": "a"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "crithai-cunliffe-lex",
+     "element": "foreign",
+     "nth": 2,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "κρσ-θαι"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "κρς-θαι"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2232",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "nissomai-cunliffe-lex",
+    "element": "foreign",
+    "nth": 3,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "νς- νεσ-"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "νσ-, νεσ-"
+   },
+   "summary": "The print has \"νσ-, νεσ-,\": the medial σ before the hyphen, where the encoding has the final ς, and a comma between the two stems, which the encoding leaves out.",
+   "scan": {
+    "page": 280,
+    "col": "a"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "nissomai-cunliffe-lex",
+     "element": "foreign",
+     "nth": 3,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "νσ-, νεσ-"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "νς- νεσ-"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2233",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "peteenos-cunliffe-lex",
+    "element": "foreign",
+    "nth": 2,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "πετ-ες-ηνός"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "πετ-εσ-ηνός"
+   },
+   "summary": "The print has πετ-εσ-ηνός, with σ before the hyphen; the encoding has final ς.",
+   "scan": {
+    "page": 327,
+    "col": "a"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "peteenos-cunliffe-lex",
+     "element": "foreign",
+     "nth": 2,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "πετ-εσ-ηνός"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "πετ-ες-ηνός"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2234",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "aprotimastos-cunliffe-lex",
+    "element": "foreign",
+    "nth": 2,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "προς-.3"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "προσ- (3)"
+   },
+   "summary": "The print has \"προσ- (3)\": the medial σ before the hyphen, where the encoding has the final ς, and the sense number in brackets, where the encoding has \".3\".",
+   "scan": {
+    "page": 51,
+    "col": "a"
+   },
+   "date": "2026-11-27",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "aprotimastos-cunliffe-lex",
+     "element": "foreign",
+     "nth": 2,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "προσ- (3)"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "προς-.3"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2235",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "hapsis-cunliffe-lex",
+    "element": "head",
+    "nth": 0,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {},
+    "text": "ἁψίς"
+   },
+   "correction": {
+    "attributes": {},
+    "text": "ἀψίς"
+   },
+   "summary": "The print's headword has the smooth breathing, ἀψίς, the Homeric form; the encoding has the rough one, ἁψίς.",
+   "scan": {
+    "page": 66,
+    "col": "a"
+   },
+   "date": "2026-11-28",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "hapsis-cunliffe-lex",
+     "element": "head",
+     "nth": 0,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {},
+     "text": "ἀψίς"
+    },
+    "correction": {
+     "attributes": {},
+     "text": "ἁψίς"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2236",
+   "kind": "element",
+   "error_in": "print",
+   "target": {
+    "entry": "polyaix-cunliffe-lex",
+    "element": "foreign",
+    "nth": 1,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "-ϊκος"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "-ϊ̄κος"
+   },
+   "print_reading": "-ῖκος",
+   "summary": "Cunliffe prints the genitive ending -ῖκος, with a circumflex the accent of πολυάϊκος cannot have, for -ϊ̄κος, the diaeresis and long mark he prints on the same ending in τριχάϊξ; the encoding has the diaeresis alone, -ϊκος.",
+   "scan": {
+    "page": 336,
+    "col": "b"
+   },
+   "date": "2026-11-28",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "polyaix-cunliffe-lex",
+     "element": "foreign",
+     "nth": 1,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "-ϊ̄κος"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "-ϊκος"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2237",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "polycleis-cunliffe-lex",
+    "element": "foreign",
+    "nth": 1,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "-ϊδος"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "-ϊ̄δος"
+   },
+   "summary": "The print sets a long mark over the diaeresis of the genitive ending, -ϊ̄δος; the encoding has the diaeresis alone.",
+   "scan": {
+    "page": 337,
+    "col": "a"
+   },
+   "date": "2026-11-28",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "polycleis-cunliffe-lex",
+     "element": "foreign",
+     "nth": 1,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "-ϊ̄δος"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "-ϊδος"
+    }
+   }
+  },
+  {
+   "id": "cunliffe-1924-c2238",
+   "kind": "element",
+   "error_in": "encoding",
+   "target": {
+    "entry": "conie-cunliffe-lex",
+    "element": "foreign",
+    "nth": 2,
+    "occurrences": 1
+   },
+   "original": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "ἡ [ῖ]"
+   },
+   "correction": {
+    "attributes": {
+     "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+    },
+    "text": "ἡ (ῖ)"
+   },
+   "summary": "The print's quantity note is in round brackets; the encoding has square brackets.",
+   "scan": {
+    "page": 233,
+    "col": "a"
+   },
+   "date": "2026-11-28",
+   "inverse": {
+    "kind": "element",
+    "target": {
+     "entry": "conie-cunliffe-lex",
+     "element": "foreign",
+     "nth": 2,
+     "occurrences": 1
+    },
+    "original": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "ἡ (ῖ)"
+    },
+    "correction": {
+     "attributes": {
+      "{http://www.w3.org/XML/1998/namespace}lang": "greek"
+     },
+     "text": "ἡ [ῖ]"
+    }
+   }
   }
  ]
 }

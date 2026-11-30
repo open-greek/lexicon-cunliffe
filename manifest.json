@@ -78,8 +78,8 @@
  },
  "citation_target": {
   "corpus": "https://github.com/open-greek/open-greek-corpus",
-  "release": "corpus-2026-11-28",
-  "commit": "85c2f78f910579be21256932ed64c8ac247c59bb",
+  "release": "corpus-2026-11-30",
+  "commit": "7be108ffe010531f36ea4d2eaec3a929df5feaa8",
   "files": {
    "data/corpus/homerus-epic.ilias.jsonl": "74ee06791b042f615c9fd7e2969345fa86b772aabd5217ee9ffcdec8f151ca14",
    "data/corpus/homerus-epic.odyssea.jsonl": "b6e4c55889716f335deecc03e9b103e36878da68b34c73131d89f55bd44a25db"
@@ -129,8 +129,8 @@
     "last_seq": 1500,
     "first_key": "ἀπάγω",
     "last_key": "ἀτέω",
-    "bytes": 1146893,
-    "sha256": "f316fe59d08f76c36eb8c73d02ea5bcad1ad4d58e11f4481df800cb7b9df2980"
+    "bytes": 1147485,
+    "sha256": "7cf96ee41edaf4482239964ce7e73e65a26e9a0931a504d4501ca3ce0432159f"
    },
    {
     "file": "entries/0004.jsonl",
@@ -139,8 +139,8 @@
     "last_seq": 2000,
     "first_key": "ἄτη",
     "last_key": "δάϊς",
-    "bytes": 1560472,
-    "sha256": "0ef9673e209a1422171225723b3e2530a8fa4823775a73a6ae21991c8758d9c7"
+    "bytes": 1560766,
+    "sha256": "662ff629d71ae30391b59b4344340d770485de177aded640e8692c5c68fe3370"
    },
    {
     "file": "entries/0005.jsonl",
@@ -159,8 +159,8 @@
     "last_seq": 3000,
     "first_key": "δῷσι",
     "last_key": "ἐλατήρ",
-    "bytes": 1403377,
-    "sha256": "5acc03e08ae7ea3f4ac694d4bf542f4d6bcbdce10cbe0eadde6d8fe8b51971ea"
+    "bytes": 1403607,
+    "sha256": "c0f3e2cda4fc09927e6757baa5fddfb8f9e17dca8e2f1ca3ba76f02ef0262920"
    },
    {
     "file": "entries/0007.jsonl",
@@ -169,8 +169,8 @@
     "last_seq": 3500,
     "first_key": "ἐλαύνω",
     "last_key": "ἐπέδησε",
-    "bytes": 1072092,
-    "sha256": "e062ce6c09cf303c54bd5ab8c73073d27dab541ff0289552089f67ed56140ef3"
+    "bytes": 1072644,
+    "sha256": "855623a672d5a0b8532ddc0452c3421d02a4bfbd0456576c4d03f7d8b359a063"
    },
    {
     "file": "entries/0008.jsonl",
@@ -189,8 +189,8 @@
     "last_seq": 4500,
     "first_key": "ἐρύσαντο",
     "last_key": "ἤειρε",
-    "bytes": 1245779,
-    "sha256": "c5bc3e4b772f63b80575362c2e2416fe7b2e4fb029d78923547b9aa730f0f675"
+    "bytes": 1246272,
+    "sha256": "506e03342eaa540e83d9ceed7926281bf6ebac8a3f29610e4b3f8ce0a3fd59ad"
    },
    {
     "file": "entries/0010.jsonl",
@@ -199,8 +199,8 @@
     "last_seq": 5000,
     "first_key": "ἠέλιος",
     "last_key": "ἱμερτός",
-    "bytes": 1437431,
-    "sha256": "3f9ad311d3b26448428a68507dbdc17dc187564fa7d0ed3d5e7195c391676695"
+    "bytes": 1437726,
+    "sha256": "c92796f2daee70e984e41bdb4444c73c6a4988d4f1314da6c9bfce67f4f28159"
    },
    {
     "file": "entries/0011.jsonl",
@@ -219,8 +219,8 @@
     "last_seq": 6000,
     "first_key": "κέλευθος",
     "last_key": "λελειμμένος",
-    "bytes": 1494721,
-    "sha256": "4cb54612958d0ea340605df53284458e908a86d4daea852be9a7277f76a4b3e9"
+    "bytes": 1495206,
+    "sha256": "e90afffc9b5a8fc793e61e9085cf324521cc684a689b3ea7212e0644cd1f72f9"
    },
    {
     "file": "entries/0013.jsonl",
@@ -229,8 +229,8 @@
     "last_seq": 6500,
     "first_key": "λέλειπται",
     "last_key": "μνῆμα",
-    "bytes": 1492070,
-    "sha256": "aec7d1f07fd6db675283646c47aa140662955515aa8614a1339cb675acba2b51"
+    "bytes": 1492325,
+    "sha256": "b4096fc003679ea170d6430666cb41029e6c0967c4b0fda974926708dd00bdbc"
    },
    {
     "file": "entries/0014.jsonl",
@@ -239,8 +239,8 @@
     "last_seq": 7000,
     "first_key": "μνημοσύνη",
     "last_key": "ὀνομαίνω",
-    "bytes": 1415553,
-    "sha256": "596e0a21a1ca1bfbcdef3a694798d32ac0371a5b8d3fbb7bb4f35415794282ae"
+    "bytes": 1416212,
+    "sha256": "d37f41574cd6bfbd4178416c523a974ee4948a7171df63088cb197f38e9db231"
    },
    {
     "file": "entries/0015.jsonl",
@@ -259,8 +259,8 @@
     "last_seq": 8000,
     "first_key": "πεῖραρ",
     "last_key": "πόσις",
-    "bytes": 1243384,
-    "sha256": "14437d8eb213aa0cb28df8d67ff51c3ac14f2ab532d47f8b1cd5b2b843957e36"
+    "bytes": 1244371,
+    "sha256": "b6aad80e4700d35ea6494cc00652e72898f5f09da7da956a63daf4d570889cbb"
    },
    {
     "file": "entries/0017.jsonl",
@@ -289,8 +289,8 @@
     "last_seq": 9500,
     "first_key": "τοσσοῦτος",
     "last_key": "φραδής",
-    "bytes": 1364332,
-    "sha256": "8ff6ccfb0b6f0747be634406d6e25051bbe488256c75c09420fe632063e709c5"
+    "bytes": 1364620,
+    "sha256": "a097711bf4678fc5f892c9cd2e7e2a72d7fc5aee2d11a6d1aafe06518fc8bb70"
    },
    {
     "file": "entries/0020.jsonl",
@@ -299,24 +299,24 @@
     "last_seq": 9852,
     "first_key": "φράδμων",
     "last_key": "-σε",
-    "bytes": 1049979,
-    "sha256": "fce6f0f1458d80b060ab0100bb0fef383c34e552156f9ba636a53c238941cfcb"
+    "bytes": 1050617,
+    "sha256": "8c73a89447de83b67975f312779fff43b103cc465efa229c0e6e99aea4efcd45"
    }
   ],
   "keys": {
    "file": "keys.json",
-   "bytes": 448734,
-   "sha256": "1820a7a37564c903d21160aaaa214b06359e948c3739029a7d8a20b7611af851"
+   "bytes": 448771,
+   "sha256": "39166830b91507862cbf537748b83b32275ba129faf05ad9fd7f9da09be0d34e"
   },
   "readme": {
    "file": "README.md",
    "bytes": 10375,
-   "sha256": "09e705ed94bc367b58a97d5cf41435369798fa4ce91b77cb953fc3863eb813bb"
+   "sha256": "90432a03b6224b4fc563475b3568144a7ce81d7c7e468002c953be998b7ca912"
   },
   "corrections": {
    "file": "corrections.json",
-   "bytes": 2076651,
-   "sha256": "bcf4411c80796cc123f9d67af24ae03047541ee7aa9f209a745ffb63e08a7878"
+   "bytes": 2099394,
+   "sha256": "48614957dfb6790b1ca48bdb728e0d4eb08d2fc150bde659ac851c0682b10083"
   },
   "pages": {
    "file": "pages.json",
@@ -349,12 +349,12 @@
  },
  "publication": {
   "repository": "https://github.com/open-greek/lexicon-cunliffe",
-  "release": "cunliffe-2026-11-27",
-  "date": "2026-11-27",
+  "release": "cunliffe-2026-11-30",
+  "date": "2026-11-30",
   "license_text": "LICENSE",
-  "build_manifest_sha256": "ce21573ee421b82b76740602dbc0ad5406ac630eb6e3815d6de5c4a420c46322",
+  "build_manifest_sha256": "3225fec4f55aed9ca9b292fa439266c22a1c471b5616a29292f98094ae30b2a4",
   "corrections": {
-   "build_sha256": "2e348f81dcc076269c671f248c772e2479258b869f5cfc1d6b30d4df49c6f7ed",
+   "build_sha256": "cbae7227662a4120f390899bf3c08dea77e5ef884b098fa3a76b5f2810e53541",
    "withheld_fields": [
     "evidence"
    ]
