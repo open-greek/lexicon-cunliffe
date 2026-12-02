@@ -4,7 +4,7 @@ Richard John Cunliffe, *A Lexicon of the Homeric Dialect* (London: Blackie
 and Son, 1924), the main lexicon, pages 1 to 430, as structured data: every
 entry as a JSON object with its text, senses, references to the Iliad and
 Odyssey, cross-references and the page it is printed on. This is release
-`cunliffe-2026-11-30`, with 9,852 entries: 9,810 words and
+`cunliffe-2026-12-02`, with 9,852 entries: 9,810 words and
 the 42 prefixes and suffixes printed after them.
 
 Not included: the grammatical appendix on pages 431 to 452, and Cunliffe's
@@ -99,7 +99,7 @@ were read on the scan.
 Every entry has `quality` `transcribed-checked`: a transcription checked
 against the print. 92,926 of the 92,948
 references are linked to a passage of the Open Greek Corpus release
-`corpus-2026-11-30`, and `reverse/` lists, for every line of the two
+`corpus-2026-12-03`, and `reverse/` lists, for every line of the two
 poems, the entries that cite it.
 
 ## Known problems
@@ -112,8 +112,9 @@ poems, the entries that cite it.
   check does not find on their line (mostly words Cunliffe supplies rather
   than quotes) have not all been read.
 - Long and short marks inside the entries (in forms and quotations) are as
-  the encoding has them. Only the headwords and the notes beside them were
-  read on the scan.
+  the encoding has them, apart from 25 places read on the scan where a
+  search found an ending or a form marked otherwise than its headword. The
+  headwords and the notes beside them were all read on the scan.
 - Slips of the corrected kinds that the searches cannot find may remain: a
   name written small that Homer also has as a common word, a space lost
   before a word, a misread letter that still makes a word.
@@ -154,7 +155,7 @@ evidence behind each record is not part of this repository.
 Cite the release you used, by its tag:
 
 > Richard John Cunliffe, A Lexicon of the Homeric Dialect (1924), Open
-> Greek digital edition, release `cunliffe-2026-11-30` (2026-11-30),
+> Greek digital edition, release `cunliffe-2026-12-02` (2026-12-02),
 > https://github.com/open-greek/lexicon-cunliffe. Digital text from the Perseus Digital Library TEI
 > encoding (Tufts University), edited by Gregory Crane, with many
 > corrections by Helma Dik.
