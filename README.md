@@ -4,7 +4,7 @@ Richard John Cunliffe, *A Lexicon of the Homeric Dialect* (London: Blackie
 and Son, 1924), the main lexicon, pages 1 to 430, as structured data: every
 entry as a JSON object with its text, senses, references to the Iliad and
 Odyssey, cross-references and the page it is printed on. This is release
-`cunliffe-2026-12-08`, with 9,852 entries: 9,810 words and
+`cunliffe-2026-12-14`, with 9,852 entries: 9,810 words and
 the 42 prefixes and suffixes printed after them.
 
 Not included: the grammatical appendix on pages 431 to 452, and Cunliffe's
@@ -99,7 +99,7 @@ were read on the scan.
 Every entry has `quality` `transcribed-checked`: a transcription checked
 against the print. 92,926 of the 92,948
 references are linked to a passage of the Open Greek Corpus release
-`corpus-2026-12-03`, and `reverse/` lists, for every line of the two
+`corpus-2026-12-04`, and `reverse/` lists, for every line of the two
 poems, the entries that cite it.
 
 ## Known problems
@@ -155,7 +155,7 @@ evidence behind each record is not part of this repository.
 Cite the release you used, by its tag:
 
 > Richard John Cunliffe, A Lexicon of the Homeric Dialect (1924), Open
-> Greek digital edition, release `cunliffe-2026-12-08` (2026-12-08),
+> Greek digital edition, release `cunliffe-2026-12-14` (2026-12-14),
 > https://github.com/open-greek/lexicon-cunliffe. Digital text from the Perseus Digital Library TEI
 > encoding (Tufts University), edited by Gregory Crane, with many
 > corrections by Helma Dik.
