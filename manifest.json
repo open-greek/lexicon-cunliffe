@@ -78,8 +78,8 @@
  },
  "citation_target": {
   "corpus": "https://github.com/open-greek/open-greek-corpus",
-  "release": "corpus-2026-12-04",
-  "commit": "3fcb60d536e6a11fc6716e17d2a7896d4d5c43c8",
+  "release": "corpus-2026-12-19",
+  "commit": "0da924f470c91db6ae22692c032673867a17d7c9",
   "files": {
    "data/corpus/homerus-epic.ilias.jsonl": "74ee06791b042f615c9fd7e2969345fa86b772aabd5217ee9ffcdec8f151ca14",
    "data/corpus/homerus-epic.odyssea.jsonl": "b6e4c55889716f335deecc03e9b103e36878da68b34c73131d89f55bd44a25db"
@@ -311,7 +311,7 @@
   "readme": {
    "file": "README.md",
    "bytes": 10491,
-   "sha256": "6f5187f912f5f2120d426decb27522ff720669021a916f4c2215463ba5885794"
+   "sha256": "3ff503272da12fd097cd680161f41b452f863a3f15e7caf4329e1bc6afdb225c"
   },
   "corrections": {
    "file": "corrections.json",
@@ -349,10 +349,10 @@
  },
  "publication": {
   "repository": "https://github.com/open-greek/lexicon-cunliffe",
-  "release": "cunliffe-2026-12-14",
-  "date": "2026-12-14",
+  "release": "cunliffe-2026-12-19",
+  "date": "2026-12-19",
   "license_text": "LICENSE",
-  "build_manifest_sha256": "7ef98dd4e829d02eea4e526f7d6d9a833d860253615cb76cc3fed0687b54322b",
+  "build_manifest_sha256": "3fefe2d1fe6c90fc8157e193af38832d2eb54eb09319f7275c69b0ef2826632b",
   "corrections": {
    "build_sha256": "cbae7227662a4120f390899bf3c08dea77e5ef884b098fa3a76b5f2810e53541",
    "withheld_fields": [
