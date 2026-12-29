@@ -311,7 +311,7 @@
   "readme": {
    "file": "README.md",
    "bytes": 10491,
-   "sha256": "3ff503272da12fd097cd680161f41b452f863a3f15e7caf4329e1bc6afdb225c"
+   "sha256": "c52884c206bd2b61c5686ca38781086df1651bee2b358844fc18be9f970bc13e"
   },
   "corrections": {
    "file": "corrections.json",
@@ -349,10 +349,10 @@
  },
  "publication": {
   "repository": "https://github.com/open-greek/lexicon-cunliffe",
-  "release": "cunliffe-2026-12-19",
-  "date": "2026-12-19",
+  "release": "cunliffe-2026-12-29",
+  "date": "2026-12-29",
   "license_text": "LICENSE",
-  "build_manifest_sha256": "3fefe2d1fe6c90fc8157e193af38832d2eb54eb09319f7275c69b0ef2826632b",
+  "build_manifest_sha256": "08a7e85fea6b600846a9153e0f7eb8fea30b6d7bb5c2b2c5137780de30ddfd0f",
   "corrections": {
    "build_sha256": "cbae7227662a4120f390899bf3c08dea77e5ef884b098fa3a76b5f2810e53541",
    "withheld_fields": [

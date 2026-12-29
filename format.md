@@ -1,6 +1,6 @@
 # Lexicon entry format (open-greek-lexica 0.3.0)
 
-> This copy of the format comes with release `cunliffe-2026-12-19` of
+> This copy of the format comes with release `cunliffe-2026-12-29` of
 > `cunliffe-1924`. The programs it names under `scripts/` build the lexica and
 > are not part of this repository, and neither is `lookup/`, the lemma
 > lookup. The JSON Schemas are in `schema/` and the test vectors in
@@ -138,7 +138,13 @@ vector is a new normalization version.
   ἀχεύω and ἀχέω, the verb of grieving, not to ἀχέω for ἰαχέω). The build
   stops on a pin that does not name exactly one reference of its entry by
   its word, names an entry that is not there, is an Addenda note or lacks
-  the word as a key, changes nothing, or is listed twice. An Addenda
+  the word as a key, changes nothing, or is listed twice. A pin's target
+  may be a list of two or more entries, for a word that the print gives
+  under each homograph ("λέκτο, v. sub λέγω A, Β."): the reference then has
+  one `xrefs` item for each, with the same span, in the order given. The build
+  stops on a list pin on an entry that has alternative keys or more than one
+  cross-reference: the order reads a note with as many keys as targets as one
+  form for each target, and a list adds targets without adding forms. An Addenda
   amendment links to every entry with the key of the word it amends, or,
   when it names a sense (`III. 1`), to those that have it (the longest, when
   none has). Cunliffe's references go where the encoding sends them.
@@ -513,11 +519,13 @@ lookup does not try to read, and `coverage.json` lists them apart
 
 ### Order of a lemma's entries
 
-The stages find a lemma's entries; the rule `open-greek-lexica-entry-order/5`
+The stages find a lemma's entries; the rule `open-greek-lexica-entry-order/6`
 (in `build_lexicon_lemma_lookup.py`) puts them in order, so that the first
 is the entry a reader looking up the word wants: the article on the word,
 not a note on one of its forms. It reads the entries, and the
 cross-reference pins the build applied (`xref_pins.json`, under `xrefs`).
+The mapping record's `xref_pins.pins` counts the pinned links, one for each
+target of a pin, so a pin with two targets counts twice.
 
 A **pointer** is an entry that only sends the reader to another: an entry
 of the kind `cross-reference` (LSJ8's "ἀγεννία, v. sub ἀγέννεια."), or one
@@ -535,8 +543,10 @@ prints at most 80 code points (a printed line is about 67), in words:
   a form, with an abbreviation, a number or a bracket before "of" and an
   abbreviation or nothing before "for" ("εἰσί, εἰσίν, 3 pl. of εἰμί
   (sum).", "ὅπερ, Ep. for ὅσπερ, Il. 7. 114.", "μάλιστα, Adv., Sup. of
-  μάλα", "γενή, ἡ, poët. for γενεά"), and "v. X" ("εὐθεῖα, ἡ, v. εὐθύς."),
-  but not a source's sub voce ("Suid. v. Σωσίβιος"). A gloss after the word
+  μάλα", "γενή, ἡ, poët. for γενεά"), and "v. X" or "v. s. X" ("εὐθεῖα, ἡ, v.
+  εὐθύς."; "ἀνηλής, v. s. ἀνηλεής.", read like "v. X" since rule 6,
+  21 December 2026), but not a source's sub voce ("Suid. v. Σωσίβιος") or
+  its "s. v.". A gloss after the word
   is the word's ("θῆϊον, τό, Ep. for θεῖον, brimstone"), except in the note
   of an adverb or a feminine, a word of its own, which glosses itself
   ("δεόντως, Adv. of δέον, as it ought"; "δεσπότειρα, fem. of δεσπότης, a
@@ -602,8 +612,8 @@ in words too.
    οἱ, αἱ, τά, indecl. sixty, Hom., etc.; v. sub ἕξ.") leads, by step 1
    among such pointers, and the entries it names follow it. Its own gloss
    is a word of three letters or more outside brackets and the headword,
-   before the first word the note names (a gloss after "for X", "v. sub X"
-   or a word derived from it, "whence X" or "hence X", is X's: "ῥύω,
+   before the first word the note names (a gloss after "for X", "v. sub X",
+   "v. s. X" or a word derived from it, "whence X" or "hence X", is X's: "ῥύω,
    whence ἐρύω, to draw; v. sub ῥύομαι." is only a pointer), that is not
    a referral or a word
    on the form's use ("shortened", "rare", "only"), nor a Latin equivalent
